@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+
+venv/
+
+yellow_tripdata_2019-01.parquet
+
+
